@@ -539,7 +539,7 @@ jobs:
             paths=$(tr ' ' '\n' <<< "${{steps.conda-build-and-upload.outputs.paths}}")
             echo "newline-separated-paths=$paths" >> $GITHUB_OUTPUT
       - name: Create GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
             tag_name: ${{ github.ref_name }}
             name: your_release_name # Replace with the name for your release
